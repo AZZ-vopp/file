@@ -1,6 +1,6 @@
 # Max Ben Plus — Tải về
 
-Phiên bản **1.0.12 (build 89)** · cập nhật 23/12/2026
+Phiên bản **1.0.12 (build 90)** · cập nhật 23/12/2026
 
 Các đường dẫn chính đi qua `gh-proxy.com` để tải nhanh và ổn định hơn ở Việt Nam.
 Mỗi bản có thêm **link dự phòng cho Trung Quốc** (`ghfast.top`) và **cho Nga** (tải thẳng từ GitHub), dùng khi link chính không tải được.
@@ -12,62 +12,62 @@ Từ bản này, app trên Android, Windows và macOS tự báo khi có bản m�
 
 ### arm64-v8a — hầu hết điện thoại Android hiện nay (khuyên dùng) · 31.2 MB
 
-[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-arm64-v8a.apk)
+[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-arm64-v8a.apk)
 
 ```
-https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-arm64-v8a.apk
+https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-arm64-v8a.apk
 ```
 
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-arm64-v8a.apk
+https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-arm64-v8a.apk
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
 
 ```
-https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-arm64-v8a.apk
+https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-arm64-v8a.apk
 ```
 
 ### armeabi-v7a — máy Android đời cũ (32-bit) · 31.4 MB
 
-[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-armeabi-v7a.apk)
+[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-armeabi-v7a.apk)
 
 ```
-https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-armeabi-v7a.apk
+https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-armeabi-v7a.apk
 ```
 
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-armeabi-v7a.apk
+https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-armeabi-v7a.apk
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
 
 ```
-https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-armeabi-v7a.apk
+https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-armeabi-v7a.apk
 ```
 
 ### x86_64 — giả lập Android trên máy tính (LDPlayer, MuMu…) · 32.9 MB
 
-[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-x86_64.apk)
+[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-x86_64.apk)
 
 ```
-https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-x86_64.apk
+https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-x86_64.apk
 ```
 
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-x86_64.apk
+https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-x86_64.apk
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
 
 ```
-https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Android-1.0.12-build89-x86_64.apk
+https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Android-1.0.12-build90-x86_64.apk
 ```
 
 Không biết chọn bản nào thì tải **arm64-v8a**.
@@ -76,42 +76,42 @@ Không biết chọn bản nào thì tải **arm64-v8a**.
 
 ### Bản cài đặt — có biểu tượng ở Start menu (khuyên dùng) · 25.2 MB
 
-[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Windows-1.0.12-build89-setup.exe)
+[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Windows-1.0.12-build90-setup.exe)
 
 ```
-https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Windows-1.0.12-build89-setup.exe
+https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Windows-1.0.12-build90-setup.exe
 ```
 
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Windows-1.0.12-build89-setup.exe
+https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Windows-1.0.12-build90-setup.exe
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
 
 ```
-https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Windows-1.0.12-build89-setup.exe
+https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Windows-1.0.12-build90-setup.exe
 ```
 
 ### Bản portable — giải nén rồi chạy `MAXBEN-PLUS.exe`, không cần cài · 33.5 MB
 
-[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Windows-1.0.12-build89-portable.zip)
+[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Windows-1.0.12-build90-portable.zip)
 
 ```
-https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Windows-1.0.12-build89-portable.zip
+https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Windows-1.0.12-build90-portable.zip
 ```
 
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Windows-1.0.12-build89-portable.zip
+https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Windows-1.0.12-build90-portable.zip
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
 
 ```
-https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-Windows-1.0.12-build89-portable.zip
+https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-Windows-1.0.12-build90-portable.zip
 ```
 
 Yêu cầu Windows 10/11 64-bit. Lần kết nối đầu tiên Windows sẽ hỏi quyền quản trị để bật chế độ TUN.
@@ -122,44 +122,44 @@ Với bản portable, lần bật VPN đầu tiên app cài phần dịch vụ v
 
 ### Bản .dmg — khuyên dùng, đã được Apple kiểm tra (notarize) · 58.6 MB
 
-[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-macOS-1.0.12-build89.dmg)
+[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-macOS-1.0.12-build90.dmg)
 
 ```
-https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-macOS-1.0.12-build89.dmg
+https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-macOS-1.0.12-build90.dmg
 ```
 
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-macOS-1.0.12-build89.dmg
+https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-macOS-1.0.12-build90.dmg
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
 
 ```
-https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-macOS-1.0.12-build89.dmg
+https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-macOS-1.0.12-build90.dmg
 ```
 
 Mở file `.dmg`, kéo **Max Ben Plus** vào thư mục **Applications**, rồi mở app từ Launchpad. Đừng mở app ngay trong cửa sổ `.dmg`.
 
 ### Bản cài đặt .pkg — dùng khi .dmg không mở được hoặc để thay bản cũ tên TNETZ · 52.3 MB
 
-[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-macOS-1.0.12-build89.pkg)
+[**⬇ Tải về**](https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-macOS-1.0.12-build90.pkg)
 
 ```
-https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-macOS-1.0.12-build89.pkg
+https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-macOS-1.0.12-build90.pkg
 ```
 
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-macOS-1.0.12-build89.pkg
+https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-macOS-1.0.12-build90.pkg
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
 
 ```
-https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build89/MAXBEN-PLUS-macOS-1.0.12-build89.pkg
+https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build90/MAXBEN-PLUS-macOS-1.0.12-build90.pkg
 ```
 
 Mở file `.pkg` và làm theo hướng dẫn; app được cài vào thư mục Applications với tên **Max Ben Plus**. Nếu Mac báo không mở được, vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Vẫn mở**. Cả hai bản đều chạy trên Mac chip Apple (M1–M4) và Mac Intel.
@@ -171,11 +171,11 @@ Bản iOS được phát hành qua TestFlight/App Store, không tải trực ti�
 ## Kiểm tra file (SHA-256)
 
 ```
-99c11f9922bc7cf22c470b22afee80bb482e2c5f8c7f0c09e791c3e450507d01  MAXBEN-PLUS-Android-1.0.12-build89-arm64-v8a.apk
-cf38bcf38881f6acb9b06433955964ce5983e75d0639653063b0759b40db8094  MAXBEN-PLUS-Android-1.0.12-build89-armeabi-v7a.apk
-226d8ceab2045edf25d6c64a8df400f283e7126d6afbb4e04b43a628e2524321  MAXBEN-PLUS-Android-1.0.12-build89-x86_64.apk
-1310a04f33b2b66d29159ba70584452b060edb96b2659e4c27d316aad43a78fc  MAXBEN-PLUS-Windows-1.0.12-build89-setup.exe
-7db58e2ec2dfa00e7d74bfefb9719528436f226a308cacd3150f17d5ce265b7b  MAXBEN-PLUS-Windows-1.0.12-build89-portable.zip
-d22152ac5bb0185de9cd79ce2b71fb073d1f4a9fa41842c2ddb6f1dc97d93ede  MAXBEN-PLUS-macOS-1.0.12-build89.pkg
-85c5599b43835c3324017fb50716dfb9acb20b0732874d176e5a8a8a2dde4d32  MAXBEN-PLUS-macOS-1.0.12-build89.dmg
+ec4e2f0deb9fea3058d6d5e3e0a86903693f08a7302d854f084c6da33773ad31  MAXBEN-PLUS-Android-1.0.12-build90-arm64-v8a.apk
+99c1b38f5548387a271a2232aae62ce52ea45ffd8af38f2150a0eb02c7957a5b  MAXBEN-PLUS-Android-1.0.12-build90-armeabi-v7a.apk
+eacf0ac36043d972c277fc6d325ccc307bc0d7bcc1d9a63544d23abca8cd0071  MAXBEN-PLUS-Android-1.0.12-build90-x86_64.apk
+ef375dac0ed45de12dc7321d2bfabc489617d4fc46f84ecda01abcc06499939c  MAXBEN-PLUS-Windows-1.0.12-build90-setup.exe
+70f6a80e5b95d90202e721dea977744e4fd4ddd27cba5891796f39693e055d19  MAXBEN-PLUS-Windows-1.0.12-build90-portable.zip
+ba833265c1cdc89dffa3b75aafd0cddafcf2e4d5088d6cda43dbb009b98aa76e  MAXBEN-PLUS-macOS-1.0.12-build90.pkg
+6b257b9f86b2530b2bcc49d1dec57427dd58392652d8799f97be2b345027ff43  MAXBEN-PLUS-macOS-1.0.12-build90.dmg
 ```
