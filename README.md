@@ -3,7 +3,7 @@
 Phiên bản **1.0.12 (build 100)** · cập nhật 28/12/2026
 
 Các đường dẫn chính đi qua `gh-proxy.com` để tải nhanh và ổn định hơn ở Việt Nam.
-Mỗi bản có thêm **link dự phòng cho Trung Quốc** (`ghfast.top`) và **cho Nga** (tải thẳng từ GitHub), dùng khi link chính không tải được.
+Mỗi bản có thêm **link dự phòng cho Trung Quốc** (`gh-proxy.org`) và **cho Nga** (tải thẳng từ GitHub), dùng khi link chính không tải được.
 Bấm **Tải về** để tải ngay, hoặc bấm nút **Copy** ở góc phải mỗi ô link để sao chép đường dẫn.
 
 Từ bản này, app trên Android, Windows và macOS tự báo khi có bản mới (chấm đỏ ở trang chủ) và tự tải, tự cài khi bạn bấm **Cập nhật**.
@@ -23,7 +23,7 @@ https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Android-1.0.12-build100-arm64-v8a.apk
+https://gh-proxy.org/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Android-1.0.12-build100-arm64-v8a.apk
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
@@ -43,7 +43,7 @@ https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Android-1.0.12-build100-armeabi-v7a.apk
+https://gh-proxy.org/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Android-1.0.12-build100-armeabi-v7a.apk
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
@@ -63,7 +63,7 @@ https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Android-1.0.12-build100-x86_64.apk
+https://gh-proxy.org/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Android-1.0.12-build100-x86_64.apk
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
@@ -87,7 +87,7 @@ https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Windows-1.0.12-build100-setup.exe
+https://gh-proxy.org/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Windows-1.0.12-build100-setup.exe
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
@@ -107,7 +107,7 @@ https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Windows-1.0.12-build100-portable.zip
+https://gh-proxy.org/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-Windows-1.0.12-build100-portable.zip
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
@@ -133,7 +133,7 @@ https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-macOS-1.0.12-build100.dmg
+https://gh-proxy.org/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-macOS-1.0.12-build100.dmg
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
@@ -155,7 +155,7 @@ https://gh-proxy.com/https://github.com/AZZ-vopp/maxben-plus/releases/download/1
 **Dự phòng Trung Quốc**
 
 ```
-https://ghfast.top/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-macOS-1.0.12-build100.pkg
+https://gh-proxy.org/https://github.com/AZZ-vopp/maxben-plus/releases/download/1.0.12-build100/MAXBEN-PLUS-macOS-1.0.12-build100.pkg
 ```
 
 **Dự phòng Nga** (tải thẳng từ GitHub)
